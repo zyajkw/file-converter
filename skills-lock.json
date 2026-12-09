@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "skills": {
+    "publish-work-to-gallery": {
+      "source": "https://gitcode.com/Lingxi-HandsOn/gallery.git",
+      "sourceUrl": "https://gitcode.com/Lingxi-HandsOn/gallery.git",
+      "sourceType": "git",
+      "skillPath": "skills/publish-work-to-gallery/SKILL.md",
+      "computedHash": "ba82beffb015fb069b849698a6a52aff5c5fa4855f74b89d7b88435ffd57fe39"
+    }
+  }
+}
